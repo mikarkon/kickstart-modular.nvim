@@ -133,4 +133,9 @@ return {
       }
     end,
   },
+  {
+    'rizukirr/droid-nvim',
+    ft = { 'kotlin', 'groovy', 'xml' },
+    opts = {},
+  },
 }

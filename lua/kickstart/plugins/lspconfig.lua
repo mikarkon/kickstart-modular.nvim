@@ -128,6 +128,8 @@ return {
         pyright = {},
         ruff = {},
         xmlformatter = {},
+        kotlin_lsp = {},
+        jls = {},
 
         -- pyright = {},
         -- rust_analyzer = {},
